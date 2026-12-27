@@ -1,6 +1,25 @@
-# Playbook Lab School — treinamento corporativo de IA
+# Playbook Lab School: treinamento corporativo de IA
 
-Landing page B2B da oferta de capacitação em IA da Playbook Lab.
+Landing page B2B da oferta de capacitação em IA da Playbook Lab, com três programas: AI Foundations, AI Workshops e AI Tech-help.
+
+**No ar:** https://playbook-lab-school.vercel.app
+
+![Topo da landing](docs/images/hero.png)
+
+![React](https://img.shields.io/badge/React-18-61dafb?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646cff?style=flat-square&logo=vite&logoColor=white)
+![Vercel](https://img.shields.io/badge/deploy-Vercel-000?style=flat-square&logo=vercel)
+
+## Telas
+
+| Por que treinar | Programas |
+|---|---|
+| ![Seção por que treinar](docs/images/por-que-treinar.png) | ![Seção de programas](docs/images/programas.png) |
+
+<p align="center"><img src="docs/images/mobile.png" alt="Landing no celular" width="280" /></p>
+
+## Rodar localmente
 
 ```bash
 npm install
